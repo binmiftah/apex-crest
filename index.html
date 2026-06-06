@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Apex Crest International College — Nurturing global leaders through unrivaled academic excellence in Nigeria." />
+  <title>Apex Crest International College — Elite Secondary Education</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Source Sans 3"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            crest: {
+              navy: '#0f172a',
+              crimson: '#b91c1c',
+              gold: '#f59e0b',
+            }
+          },
+          animation: {
+            'fade-up': 'fadeUp 0.6s ease forwards',
+            'count-up': 'countUp 1.2s ease forwards',
+            'toast-in': 'toastIn 0.4s ease forwards',
+            'toast-out': 'toastOut 0.35s ease forwards',
+          },
+          keyframes: {
+            fadeUp: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            countUp: {
+              '0%': { opacity: '0', transform: 'scale(0.9)' },
+              '100%': { opacity: '1', transform: 'scale(1)' },
+            },
+            toastIn: {
+              '0%': { opacity: '0', transform: 'translateX(100%)' },
+              '100%': { opacity: '1', transform: 'translateX(0)' },
+            },
+            toastOut: {
+              '0%': { opacity: '1', transform: 'translateX(0)' },
+              '100%': { opacity: '0', transform: 'translateX(100%)' },
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    .trophy-glow { filter: drop-shadow(0 0 15px rgba(245, 158, 11, 0.45)); }
+    .scrollbar-hide::-webkit-scrollbar { display: none; }
+    .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    .gradient-hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 40%, #0f172a 100%);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(90deg, #fbbf24, #f59e0b, #d97706);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .stat-card { animation: countUp 0.5s ease forwards; }
+    @keyframes countUp {
+      0% { opacity: 0; transform: translateY(12px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-blue-950/95 backdrop-blur-md border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 lg:h-20">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center shadow-lg shadow-amber-500/30 group-hover:scale-105 transition-transform duration-300">
+          <svg class="w-6 h-6 text-blue-950" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L4 7v2h16V7L12 2zm0 4.5L18 8v8l-6 3.5L6 16V8l6-1.5zM6 18v2h12v-2H6z"/></svg>
+        </div>
+        <div>
+          <span class="font-serif font-bold text-white text-lg leading-tight block">Apex Crest</span>
+          <span class="text-amber-400 text-xs font-semibold tracking-widest uppercase">International College</span>
+        </div>
+      </a>
+      <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <li><a href="#curriculum" class="hover:text-amber-400 transition-colors">Curriculum</a></li>
+        <li><a href="#excellence" class="hover:text-amber-400 transition-colors">Excellence</a></li>
+        <li><a href="#advantage" class="hover:text-amber-400 transition-colors">The Apex Advantage</a></li>
+        <li><a href="#facilities" class="hover:text-amber-400 transition-colors">Facilities</a></li>
+        <li><a href="#trophies" class="hover:text-amber-400 transition-colors">Trophies</a></li>
+      </ul>
+      <a href="#admission" class="hidden sm:inline-flex items-center px-5 py-2.5 bg-amber-500 hover:bg-amber-400 text-blue-950 font-bold text-sm rounded-lg shadow-lg shadow-amber-500/25 hover:scale-105 transition-all duration-300">
+        Apply Now
+      </a>
+      <button id="mobileMenuBtn" class="lg:hidden text-white p-2" aria-label="Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="hidden lg:hidden bg-blue-950 border-t border-white/10 px-4 py-4 space-y-3">
+      <a href="#curriculum" class="block text-slate-300 hover:text-amber-400 py-2">Curriculum</a>
+      <a href="#excellence" class="block text-slate-300 hover:text-amber-400 py-2">Excellence</a>
+      <a href="#advantage" class="block text-slate-300 hover:text-amber-400 py-2">The Apex Advantage</a>
+      <a href="#facilities" class="block text-slate-300 hover:text-amber-400 py-2">Facilities</a>
+      <a href="#trophies" class="block text-slate-300 hover:text-amber-400 py-2">Trophies</a>
+      <a href="#admission" class="block text-amber-400 font-semibold py-2">Apply Now</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="gradient-hero relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-20 left-10 w-72 h-72 bg-amber-500 rounded-full blur-3xl"></div>
+      <div class="absolute bottom-10 right-10 w-96 h-96 bg-red-600 rounded-full blur-3xl"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32 relative">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div class="animate-fade-up">
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-amber-500/30 rounded-full px-4 py-1.5 mb-6">
+            <span class="w-2 h-2 bg-amber-400 rounded-full animate-pulse"></span>
+            <span class="text-amber-300 text-xs font-semibold tracking-wider uppercase">Est. 2008 · Lagos, Nigeria</span>
+          </div>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.25rem] font-bold text-white leading-[1.15] tracking-tight mb-6">
+            Nurturing Global Leaders Through <span class="gold-gradient-text">Unrivaled Academic Excellence.</span>
+          </h1>
+          <p class="text-slate-300 text-lg leading-relaxed mb-8 max-w-xl">
+            Where elite curriculum pathways, world-class infrastructure, and championship-winning extracurriculars converge to shape Nigeria's next generation of leaders.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#admission" class="inline-flex items-center justify-center px-8 py-4 bg-amber-500 hover:bg-amber-400 text-blue-950 font-bold rounded-xl shadow-xl shadow-amber-500/30 hover:scale-105 transition-all duration-300">
+              Schedule a Campus Tour
+            </a>
+            <button id="downloadProspectus" class="inline-flex items-center justify-center px-8 py-4 border-2 border-white/30 hover:border-amber-400 text-white hover:text-amber-400 font-semibold rounded-xl hover:scale-105 transition-all duration-300">
+              <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              Download Prospectus
+            </button>
+          </div>
+        </div>
+
+        <!-- Curriculum Tracker Badge -->
+        <div id="curriculum" class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:scale-[1.02] transition-transform duration-300">
+          <h2 class="font-serif text-xl font-bold text-white mb-2">The Unrivaled Curriculum</h2>
+          <p class="text-slate-400 text-sm mb-6">One integrated framework — three world-class certification pathways</p>
+          <div class="space-y-4">
+            <div class="flex items-start gap-4 p-4 bg-blue-950/60 rounded-xl border border-white/5 hover:border-amber-500/30 hover:scale-105 transition-all duration-300">
+              <div class="w-12 h-12 rounded-lg bg-red-700/20 flex items-center justify-center flex-shrink-0">
+                <span class="text-red-500 font-bold text-xs">UK</span>
+              </div>
+              <div>
+                <h3 class="text-white font-semibold">British Cambridge IGCSE</h3>
+                <p class="text-slate-400 text-sm mt-1">Internationally recognized qualifications with global university placement support.</p>
+                <div class="mt-2 h-1.5 bg-slate-700 rounded-full overflow-hidden"><div class="h-full bg-red-600 rounded-full w-[92%]"></div></div>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 p-4 bg-blue-950/60 rounded-xl border border-white/5 hover:border-amber-500/30 hover:scale-105 transition-all duration-300">
+              <div class="w-12 h-12 rounded-lg bg-green-700/20 flex items-center justify-center flex-shrink-0">
+                <span class="text-green-400 font-bold text-xs">WAEC</span>
+              </div>
+              <div>
+                <h3 class="text-white font-semibold">West African WAEC</h3>
+                <p class="text-slate-400 text-sm mt-1">100% distinction-track preparation across core and elective sciences.</p>
+                <div class="mt-2 h-1.5 bg-slate-700 rounded-full overflow-hidden"><div class="h-full bg-green-500 rounded-full w-[98%]"></div></div>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 p-4 bg-blue-950/60 rounded-xl border border-white/5 hover:border-amber-500/30 hover:scale-105 transition-all duration-300">
+              <div class="w-12 h-12 rounded-lg bg-amber-500/20 flex items-center justify-center flex-shrink-0">
+                <span class="text-amber-400 font-bold text-xs">JAMB</span>
+              </div>
+              <div>
+                <h3 class="text-white font-semibold">Structured JAMB Prep Systems</h3>
+                <p class="text-slate-400 text-sm mt-1">Dedicated UTME coaching from SS2 with mock exams and analytics dashboard.</p>
+                <div class="mt-2 h-1.5 bg-slate-700 rounded-full overflow-hidden"><div class="h-full bg-amber-500 rounded-full w-[95%]"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JAMB & Academic Excellence Tracker -->
+  <section id="excellence" class="py-20 lg:py-28 bg-slate-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-red-600 font-semibold text-sm tracking-widest uppercase">Academic Records</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2 mb-4">JAMB &amp; Excellence Tracker</h2>
+        <p class="text-slate-400 max-w-2xl mx-auto">Explore verified outcomes from our most recent graduating cohorts — measured, transparent, and nationally benchmarked.</p>
+      </div>
+
+      <!-- Class Tabs -->
+      <div class="flex flex-wrap justify-center gap-3 mb-10" id="classTabs">
+        <button data-class="2023" class="class-tab px-6 py-2.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-400 hover:bg-slate-700 transition-all duration-300">Class of 2023</button>
+        <button data-class="2024" class="class-tab px-6 py-2.5 rounded-full text-sm font-semibold bg-amber-500 text-blue-950 shadow-lg shadow-amber-500/25">Class of 2024</button>
+        <button data-class="2025" class="class-tab px-6 py-2.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-400 hover:bg-slate-700 transition-all duration-300">Class of 2025</button>
+      </div>
+
+      <!-- Dashboard Stats -->
+      <div id="statsDashboard" class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Progress Bars -->
+      <div id="progressBars" class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- The Apex Advantage Comparison -->
+  <section id="advantage" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <span class="text-amber-600 font-semibold text-sm tracking-widest uppercase">Why Choose Apex Crest</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">The Apex Advantage</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">See how our institution systematically outperforms conventional secondary schools across every dimension of learning.</p>
+      </div>
+
+      <!-- Desktop Table -->
+      <div class="hidden md:block overflow-hidden rounded-2xl border border-slate-200 shadow-xl">
+        <table class="w-full text-left">
+          <thead>
+            <tr class="bg-blue-950 text-white">
+              <th class="px-6 py-5 font-serif text-lg w-1/4">Dimension</th>
+              <th class="px-6 py-5 font-serif text-lg w-[37.5%]">
+                <span class="flex items-center gap-2">
+                  <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L4 7v2h16V7L12 2z"/></svg>
+                  Apex Crest International
+                </span>
+              </th>
+              <th class="px-6 py-5 font-serif text-lg w-[37.5%] text-slate-400">Regular Schools</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr class="hover:bg-amber-50/50 transition-colors">
+              <td class="px-6 py-5 font-semibold text-slate-900">Curriculum</td>
+              <td class="px-6 py-5">
+                <span class="inline-flex items-center gap-2 text-green-700 font-medium">
+                  <svg class="w-5 h-5 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  Integrated Hybrid British/Nigerian + Coding
+                </span>
+              </td>
+              <td class="px-6 py-5 text-slate-500">Basic Ministry Guidelines Only</td>
+            </tr>
+            <tr class="hover:bg-amber-50/50 transition-colors">
+              <td class="px-6 py-5 font-semibold text-slate-900">Practical Science</td>
+              <td class="px-6 py-5">
+                <span class="inline-flex items-center gap-2 text-green-700 font-medium">
+                  <svg class="w-5 h-5 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  Virtual Reality &amp; Fully Equipped STEM Bio/Chem/Physics Labs
+                </span>
+              </td>
+              <td class="px-6 py-5 text-slate-500">Alternative-to-Practical text learning</td>
+            </tr>
+            <tr class="hover:bg-amber-50/50 transition-colors">
+              <td class="px-6 py-5 font-semibold text-slate-900">Critical Thinking</td>
+              <td class="px-6 py-5">
+                <span class="inline-flex items-center gap-2 text-green-700 font-medium">
+                  <svg class="w-5 h-5 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  Compulsory Chess Club, Elite Debating Society, Global Math Olympiad Training
+                </span>
+              </td>
+              <td class="px-6 py-5 text-slate-500">Basic Rote Memorization</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Mobile Cards -->
+      <div class="md:hidden space-y-6">
+        <div class="rounded-2xl border border-slate-200 overflow-hidden shadow-lg hover:scale-105 transition-transform duration-300">
+          <div class="bg-blue-950 text-white px-5 py-3 font-serif font-bold">Curriculum</div>
+          <div class="p-5 space-y-4">
+            <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-lg">
+              <p class="text-xs font-bold text-amber-700 uppercase mb-1">Apex Crest</p>
+              <p class="text-slate-800 font-medium">Integrated Hybrid British/Nigerian + Coding</p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-lg">
+              <p class="text-xs font-bold text-slate-500 uppercase mb-1">Regular Schools</p>
+              <p class="text-slate-600">Basic Ministry Guidelines Only</p>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-200 overflow-hidden shadow-lg hover:scale-105 transition-transform duration-300">
+          <div class="bg-blue-950 text-white px-5 py-3 font-serif font-bold">Practical Science</div>
+          <div class="p-5 space-y-4">
+            <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-lg">
+              <p class="text-xs font-bold text-amber-700 uppercase mb-1">Apex Crest</p>
+              <p class="text-slate-800 font-medium">Virtual Reality &amp; Fully Equipped STEM Bio/Chem/Physics Labs</p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-lg">
+              <p class="text-xs font-bold text-slate-500 uppercase mb-1">Regular Schools</p>
+              <p class="text-slate-600">Alternative-to-Practical text learning</p>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-200 overflow-hidden shadow-lg hover:scale-105 transition-transform duration-300">
+          <div class="bg-blue-950 text-white px-5 py-3 font-serif font-bold">Critical Thinking</div>
+          <div class="p-5 space-y-4">
+            <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-lg">
+              <p class="text-xs font-bold text-amber-700 uppercase mb-1">Apex Crest</p>
+              <p class="text-slate-800 font-medium">Compulsory Chess Club, Elite Debating Society, Global Math Olympiad Training</p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-lg">
+              <p class="text-xs font-bold text-slate-500 uppercase mb-1">Regular Schools</p>
+              <p class="text-slate-600">Basic Rote Memorization</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Infrastructure & Sports Gallery -->
+  <section id="facilities" class="py-20 lg:py-28 bg-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <span class="text-red-700 font-semibold text-sm tracking-widest uppercase">World-Class Infrastructure</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">Campus &amp; Sports Facilities</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">Purpose-built environments where academic rigor meets athletic excellence.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        <!-- STEM Labs -->
+        <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition-transform duration-300">
+          <div class="h-48 bg-gradient-to-br from-blue-950 to-blue-800 flex items-center justify-center relative overflow-hidden">
+            <div class="absolute inset-0 opacity-20">
+              <div class="grid grid-cols-4 gap-2 p-6">
+                <div class="h-8 bg-amber-400/30 rounded"></div><div class="h-8 bg-amber-400/20 rounded"></div><div class="h-8 bg-amber-400/30 rounded"></div><div class="h-8 bg-amber-400/20 rounded"></div>
+                <div class="h-8 bg-red-500/20 rounded"></div><div class="h-8 bg-red-500/30 rounded"></div><div class="h-8 bg-red-500/20 rounded"></div><div class="h-8 bg-red-500/30 rounded"></div>
+              </div>
+            </div>
+            <svg class="w-16 h-16 text-amber-400 relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <div class="p-6">
+            <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Advanced STEM &amp; AI Labs</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">Robotic kits, 3D printers, and individual experiment workstations across Biology, Chemistry, and Physics — plus a dedicated AI &amp; coding suite.</p>
+          </div>
+        </div>
+
+        <!-- Sports Complex -->
+        <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition-transform duration-300">
+          <div class="h-48 bg-gradient-to-br from-green-800 to-green-950 flex items-center justify-center relative">
+            <div class="absolute bottom-0 left-0 right-0 h-16 bg-green-600/40 rounded-t-[50%]"></div>
+            <svg class="w-16 h-16 text-amber-400 relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div class="p-6">
+            <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">The Sports Complex</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">Olympic-standard mini-stadium, professional FIFA-grade football turf pitch, and multi-court indoor sports centers for year-round training.</p>
+          </div>
+        </div>
+
+        <!-- Library -->
+        <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition-transform duration-300">
+          <div class="h-48 bg-gradient-to-br from-red-900 to-blue-950 flex items-center justify-center">
+            <svg class="w-16 h-16 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          </div>
+          <div class="p-6">
+            <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Digital Learning Hub</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">12,000-volume library with e-learning terminals, quiet study pods, and 24/7 access to Cambridge &amp; JAMB digital resource banks.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Extracurricular Grid -->
+      <h3 class="font-serif text-2xl font-bold text-slate-900 mb-6 text-center">Extracurricular Excellence</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-blue-950 rounded-xl p-6 text-white hover:scale-105 transition-transform duration-300 border border-amber-500/20">
+          <div class="w-12 h-12 bg-amber-500/20 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-7 h-7 text-amber-400" fill="currentColor" viewBox="0 0 24 24"><path d="M4 4h16v2H4V4zm0 4h10v2H4V8zm0 4h14v2H4v-2zm0 4h8v2H4v-2z"/></svg>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Chess Club Masterclasses</h4>
+          <p class="text-slate-400 text-sm">FIDE-rated coaches. Compulsory from JSS1. National tournament preparation weekly.</p>
+        </div>
+        <div class="bg-blue-950 rounded-xl p-6 text-white hover:scale-105 transition-transform duration-300 border border-amber-500/20">
+          <div class="w-12 h-12 bg-amber-500/20 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-7 h-7 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Indoor Sports</h4>
+          <p class="text-slate-400 text-sm">Table Tennis, Badminton — climate-controlled courts with professional coaching staff.</p>
+        </div>
+        <div class="bg-blue-950 rounded-xl p-6 text-white hover:scale-105 transition-transform duration-300 border border-amber-500/20 sm:col-span-2 lg:col-span-1">
+          <div class="w-12 h-12 bg-amber-500/20 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-7 h-7 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Field Sports</h4>
+          <p class="text-slate-400 text-sm">Athletics, Basketball — inter-house and inter-school championship programs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trophy Cabinet -->
+  <section id="trophies" class="py-20 lg:py-28 bg-blue-950 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-amber-500 font-semibold text-sm tracking-widest uppercase">Hall of Champions</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2 mb-4">The Trophy Cabinet</h2>
+        <p class="text-slate-400 max-w-2xl mx-auto">Recent national and inter-school victories that define the Apex Crest legacy.</p>
+      </div>
+
+      <div class="flex gap-6 overflow-x-auto pb-4 scrollbar-hide snap-x snap-mandatory" id="trophyScroll">
+        <div class="flex-shrink-0 w-80 snap-center bg-white/5 border border-amber-500/20 rounded-2xl p-8 hover:scale-105 transition-transform duration-300">
+          <svg class="w-20 h-20 text-amber-500 trophy-glow mx-auto mb-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M5 3h14v2H5V3zm2 2v2h10V5H7zm-1 4h12l-1 8H8l-1-8zm3 10h6v2H9v-2z"/>
+            <path d="M7 7H5c0 2.5 1.5 4.5 4 5.5V7zm12 0h2c0 2.5-1.5 4.5-4 5.5V7z" opacity="0.6"/>
+          </svg>
+          <div class="text-center">
+            <span class="inline-block bg-amber-500/20 text-amber-400 text-xs font-bold px-3 py-1 rounded-full mb-3">Mathematics</span>
+            <h3 class="font-serif text-xl font-bold text-white mb-2">1st Place</h3>
+            <p class="text-amber-400 font-semibold">National Cowbellpedia Math Competition</p>
+            <p class="text-slate-500 text-sm mt-2">2024 · Lagos State Finals</p>
+          </div>
+        </div>
+
+        <div class="flex-shrink-0 w-80 snap-center bg-white/5 border border-amber-500/20 rounded-2xl p-8 hover:scale-105 transition-transform duration-300">
+          <svg class="w-20 h-20 text-amber-500 trophy-glow mx-auto mb-5 shadow-[0_0_15px_rgba(245,158,11,0.3)]" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2l2.4 4.8L20 8l-4 3.6L17.6 18 12 15l-5.6 3 1.6-6.4L4 8l5.6-1.2L12 2z"/>
+          </svg>
+          <div class="text-center">
+            <span class="inline-block bg-red-600/20 text-red-400 text-xs font-bold px-3 py-1 rounded-full mb-3">Debate</span>
+            <h3 class="font-serif text-xl font-bold text-white mb-2">Champions</h3>
+            <p class="text-amber-400 font-semibold">Inter-School Debate Championship</p>
+            <p class="text-slate-500 text-sm mt-2">2025 · Southwest Region</p>
+          </div>
+        </div>
+
+        <div class="flex-shrink-0 w-80 snap-center bg-white/5 border border-amber-500/20 rounded-2xl p-8 hover:scale-105 transition-transform duration-300">
+          <svg class="w-20 h-20 text-amber-500 trophy-glow mx-auto mb-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M6 9H4.5a2.5 2.5 0 010-5H6V9zm12 0V4h1.5a2.5 2.5 0 010 5H18V9zM12 14a4 4 0 004-4H8a4 4 0 004 4zm-6 2h12v2H6v-2z"/>
+          </svg>
+          <div class="text-center">
+            <span class="inline-block bg-green-600/20 text-green-400 text-xs font-bold px-3 py-1 rounded-full mb-3">Athletics</span>
+            <h3 class="font-serif text-xl font-bold text-white mb-2">Gold Medalists</h3>
+            <p class="text-amber-400 font-semibold">All-Nigeria Secondary School Track &amp; Field Tournament</p>
+            <p class="text-slate-500 text-sm mt-2">2024 · Abuja National Games</p>
+          </div>
+        </div>
+
+        <div class="flex-shrink-0 w-80 snap-center bg-white/5 border border-amber-500/20 rounded-2xl p-8 hover:scale-105 transition-transform duration-300">
+          <svg class="w-20 h-20 text-amber-500 trophy-glow mx-auto mb-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2l2.4 4.8L20 8l-4 3.6L17.6 18 12 15l-5.6 3 1.6-6.4L4 8l5.6-1.2L12 2z"/>
+          </svg>
+          <div class="text-center">
+            <span class="inline-block bg-amber-500/20 text-amber-400 text-xs font-bold px-3 py-1 rounded-full mb-3">Science</span>
+            <h3 class="font-serif text-xl font-bold text-white mb-2">1st Runner-Up</h3>
+            <p class="text-amber-400 font-semibold">National Science &amp; Engineering Fair</p>
+            <p class="text-slate-500 text-sm mt-2">2025 · Robotics Category</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admission Form -->
+  <section id="admission" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-red-700 font-semibold text-sm tracking-widest uppercase">Admissions Open</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">Begin Your Child's Journey</h2>
+        <p class="text-slate-600">Submit an admission inquiry and our registrar will respond within 24 hours.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-2xl border border-slate-100 p-8 lg:p-10">
+        <form id="admissionForm" class="space-y-6" novalidate>
+          <div>
+            <label for="parentName" class="block text-sm font-semibold text-slate-700 mb-2">Parent / Guardian Full Name</label>
+            <input type="text" id="parentName" required placeholder="Enter full legal name"
+              class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none transition-all" />
+            <p id="parentNameError" class="hidden text-red-600 text-sm mt-1">Please enter the parent or guardian's full name.</p>
+          </div>
+
+          <div>
+            <label for="whatsappPhone" class="block text-sm font-semibold text-slate-700 mb-2">Active WhatsApp Phone Number</label>
+            <div class="flex">
+              <span class="inline-flex items-center px-4 bg-slate-100 border border-r-0 border-slate-200 rounded-l-xl text-slate-600 font-semibold text-sm">+234</span>
+              <input type="tel" id="whatsappPhone" required placeholder="8012345678" maxlength="11" inputmode="numeric"
+                class="flex-1 px-4 py-3 rounded-r-xl border border-slate-200 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none transition-all" />
+            </div>
+            <p id="phoneError" class="hidden text-red-600 text-sm mt-1">Enter a valid Nigerian WhatsApp number.</p>
+          </div>
+
+          <div>
+            <label for="candidateClass" class="block text-sm font-semibold text-slate-700 mb-2">Candidate's Current Class / Grade</label>
+            <select id="candidateClass" required
+              class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none transition-all bg-white">
+              <option value="">Select class…</option>
+              <option value="JSS1">JSS1</option>
+              <option value="JSS2">JSS2</option>
+              <option value="JSS3">JSS3</option>
+              <option value="SS1">SS1</option>
+              <option value="SS2">SS2</option>
+              <option value="SS3">SS3</option>
+            </select>
+            <p id="classError" class="hidden text-red-600 text-sm mt-1">Please select a class.</p>
+          </div>
+
+          <div>
+            <label for="startTerm" class="block text-sm font-semibold text-slate-700 mb-2">Preferred Start Term</label>
+            <select id="startTerm" required
+              class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none transition-all bg-white">
+              <option value="">Select term…</option>
+              <option value="First Term 2026">First Term 2026</option>
+              <option value="Second Term 2026">Second Term 2026</option>
+              <option value="Third Term 2026">Third Term 2026</option>
+              <option value="First Term 2027">First Term 2027</option>
+            </select>
+            <p id="termError" class="hidden text-red-600 text-sm mt-1">Please select a preferred start term.</p>
+          </div>
+
+          <div>
+            <label for="specialTalents" class="block text-sm font-semibold text-slate-700 mb-2">Special Talents or Academic Interests</label>
+            <textarea id="specialTalents" rows="4" placeholder="e.g. Mathematics Olympiad, piano, football, coding…"
+              class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none transition-all resize-none"></textarea>
+          </div>
+
+          <button type="submit"
+            class="w-full py-4 bg-amber-500 hover:bg-amber-400 text-blue-950 font-bold text-lg rounded-xl shadow-xl shadow-amber-500/25 hover:scale-105 transition-all duration-300">
+            Submit Admission Inquiry
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-950 text-slate-400 py-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="font-serif text-white text-lg font-bold mb-1">Apex Crest International College</p>
+      <p class="text-sm mb-4">Nurturing Global Leaders · Lagos, Nigeria</p>
+      <p class="text-xs">&copy; 2026 Apex Crest International College. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Success Toast -->
+  <div id="toast" class="fixed top-24 right-4 z-[100] hidden max-w-sm">
+    <div class="bg-white rounded-xl shadow-2xl border border-green-200 p-5 flex items-start gap-4">
+      <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+        <svg class="w-6 h-6 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+      </div>
+      <div>
+        <p class="font-bold text-slate-900">Inquiry Submitted Successfully!</p>
+        <p class="text-slate-600 text-sm mt-1">Our admissions team will contact you on WhatsApp within 24 hours.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* ── Academic Data by Graduating Class ── */
+    const CLASS_DATA = {
+      '2023': {
+        stats: [
+          { label: 'Average UTME/JAMB Score', value: '312', suffix: '/400', icon: '📝', color: 'amber' },
+          { label: 'WAEC Mathematics Distinction', value: '100', suffix: '%', icon: '📐', color: 'green' },
+          { label: 'Top Nationwide Ranking', value: 'Top 2', suffix: '%', icon: '🏆', color: 'red' },
+        ],
+        bars: [
+          { label: 'JAMB Score Distribution (300+)', pct: 88 },
+          { label: 'WAEC Credits (5+ subjects)', pct: 97 },
+          { label: 'University Placement Rate', pct: 99 },
+          { label: 'IGCSE A*-C Grades', pct: 91 },
+        ],
+      },
+      '2024': {
+        stats: [
+          { label: 'Average UTME/JAMB Score', value: '318', suffix: '/400', icon: '📝', color: 'amber' },
+          { label: 'WAEC Mathematics Distinction', value: '100', suffix: '%', icon: '📐', color: 'green' },
+          { label: 'Top Nationwide Ranking', value: 'Top 1', suffix: '%', icon: '🏆', color: 'red' },
+        ],
+        bars: [
+          { label: 'JAMB Score Distribution (300+)', pct: 94 },
+          { label: 'WAEC Credits (5+ subjects)', pct: 100 },
+          { label: 'University Placement Rate', pct: 100 },
+          { label: 'IGCSE A*-C Grades', pct: 96 },
+        ],
+      },
+      '2025': {
+        stats: [
+          { label: 'Average UTME/JAMB Score', value: '324', suffix: '/400', icon: '📝', color: 'amber' },
+          { label: 'WAEC Mathematics Distinction', value: '100', suffix: '%', icon: '📐', color: 'green' },
+          { label: 'Top Nationwide Ranking', value: 'Top 1', suffix: '%', icon: '🏆', color: 'red' },
+        ],
+        bars: [
+          { label: 'JAMB Score Distribution (300+)', pct: 96 },
+          { label: 'WAEC Credits (5+ subjects)', pct: 100 },
+          { label: 'University Placement Rate', pct: 100 },
+          { label: 'IGCSE A*-C Grades', pct: 98 },
+        ],
+      },
+    };
+
+    const colorMap = {
+      amber: 'from-amber-500 to-amber-600',
+      green: 'from-green-500 to-green-600',
+      red: 'from-red-600 to-red-700',
+    };
+
+    function renderDashboard(classYear) {
+      const data = CLASS_DATA[classYear];
+      const dashboard = document.getElementById('statsDashboard');
+      const bars = document.getElementById('progressBars');
+
+      dashboard.innerHTML = data.stats.map((s, i) => `
+        <div class="stat-card bg-slate-800/80 border border-white/10 rounded-2xl p-8 text-center hover:scale-105 transition-transform duration-300" style="animation-delay:${i * 0.1}s">
+          <div class="text-3xl mb-3">${s.icon}</div>
+          <div class="font-serif text-4xl lg:text-5xl font-bold text-white mb-1">
+            ${s.value}<span class="text-2xl text-amber-400">${s.suffix}</span>
+          </div>
+          <p class="text-slate-400 text-sm font-medium">${s.label}</p>
+        </div>
+      `).join('');
+
+      bars.innerHTML = data.bars.map(b => `
+        <div class="bg-slate-800/60 rounded-xl p-5 border border-white/5">
+          <div class="flex justify-between text-sm mb-2">
+            <span class="text-slate-300 font-medium">${b.label}</span>
+            <span class="text-amber-400 font-bold">${b.pct}%</span>
+          </div>
+          <div class="h-3 bg-slate-700 rounded-full overflow-hidden">
+            <div class="h-full bg-gradient-to-r from-amber-500 to-amber-400 rounded-full transition-all duration-700 ease-out" style="width:0%" data-target="${b.pct}"></div>
+          </div>
+        </div>
+      `).join('');
+
+      requestAnimationFrame(() => {
+        bars.querySelectorAll('[data-target]').forEach(el => {
+          el.style.width = el.dataset.target + '%';
+        });
+      });
+    }
+
+    /* Class Tabs */
+    document.getElementById('classTabs').addEventListener('click', e => {
+      const tab = e.target.closest('.class-tab');
+      if (!tab) return;
+      document.querySelectorAll('.class-tab').forEach(t => {
+        t.className = 'class-tab px-6 py-2.5 rounded-full text-sm font-semibold bg-slate-800 text-slate-400 hover:bg-slate-700 transition-all duration-300';
+      });
+      tab.className = 'class-tab px-6 py-2.5 rounded-full text-sm font-semibold bg-amber-500 text-blue-950 shadow-lg shadow-amber-500/25';
+      renderDashboard(tab.dataset.class);
+    });
+
+    renderDashboard('2024');
+
+    /* Mobile Menu */
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('#mobileMenu a').forEach(a => {
+      a.addEventListener('click', () => document.getElementById('mobileMenu').classList.add('hidden'));
+    });
+
+    /* Prospectus Download */
+    document.getElementById('downloadProspectus').addEventListener('click', () => {
+      const toast = document.getElementById('toast');
+      toast.querySelector('p.font-bold').textContent = 'Prospectus Download Started';
+      toast.querySelector('p.text-sm').textContent = 'Your Apex Crest 2026 prospectus PDF is being prepared.';
+      showToast();
+    });
+
+    /* Phone Validation */
+    const PHONE_REGEX = /^0?[789]\d{9}$/;
+
+    function validatePhone(val) {
+      return PHONE_REGEX.test(val.replace(/\D/g, ''));
+    }
+
+    document.getElementById('whatsappPhone').addEventListener('input', e => {
+      e.target.value = e.target.value.replace(/\D/g, '').slice(0, 11);
+    });
+
+    /* Toast */
+    let toastTimeout;
+    function showToast() {
+      const toast = document.getElementById('toast');
+      toast.classList.remove('hidden');
+      toast.style.animation = 'toastIn 0.4s ease forwards';
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.style.animation = 'toastOut 0.35s ease forwards';
+        setTimeout(() => toast.classList.add('hidden'), 350);
+      }, 4500);
+    }
+
+    /* Admission Form */
+    document.getElementById('admissionForm').addEventListener('submit', e => {
+      e.preventDefault();
+      let valid = true;
+
+      const parentName = document.getElementById('parentName');
+      const phone = document.getElementById('whatsappPhone');
+      const candidateClass = document.getElementById('candidateClass');
+      const startTerm = document.getElementById('startTerm');
+
+      const showErr = (id, show) => {
+        document.getElementById(id).classList.toggle('hidden', !show);
+      };
+
+      showErr('parentNameError', false);
+      showErr('phoneError', false);
+      showErr('classError', false);
+      showErr('termError', false);
+
+      if (parentName.value.trim().length < 2) {
+        showErr('parentNameError', true);
+        valid = false;
+      }
+
+      if (!validatePhone(phone.value)) {
+        showErr('phoneError', true);
+        valid = false;
+      }
+
+      if (!candidateClass.value) {
+        showErr('classError', true);
+        valid = false;
+      }
+
+      if (!startTerm.value) {
+        showErr('termError', true);
+        valid = false;
+      }
+
+      if (!valid) return;
+
+      const payload = {
+        parentName: parentName.value.trim(),
+        whatsapp: '+234' + phone.value.replace(/^0/, ''),
+        candidateClass: candidateClass.value,
+        startTerm: startTerm.value,
+        specialTalents: document.getElementById('specialTalents').value.trim(),
+      };
+
+      console.log('Admission inquiry:', payload);
+
+      document.getElementById('toast').querySelector('p.font-bold').textContent = 'Inquiry Submitted Successfully!';
+      document.getElementById('toast').querySelector('p.text-sm').textContent = 'Our admissions team will contact you on WhatsApp within 24 hours.';
+      showToast();
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
